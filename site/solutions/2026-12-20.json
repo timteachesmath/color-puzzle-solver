@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-20",
+  "source_url": "https://www.reddit.com/r/ColorPuzzleGame/comments/1yp1xpe/daily_color_puzzle_december_20_2026/",
+  "board": [
+    [
+      "G",
+      "M",
+      "C",
+      "Y"
+    ],
+    [
+      "O",
+      "B",
+      "W",
+      "G"
+    ],
+    [
+      "L",
+      "P",
+      "O",
+      "O"
+    ],
+    [
+      "Y",
+      "B",
+      "C",
+      "O"
+    ],
+    [
+      "M",
+      "P",
+      "B",
+      "G"
+    ],
+    [
+      "L",
+      "C",
+      "M",
+      "P"
+    ],
+    [
+      "W",
+      "Y",
+      "C",
+      "R"
+    ],
+    [
+      "P",
+      "R",
+      "W",
+      "L"
+    ],
+    [
+      "G",
+      "R",
+      "W",
+      "Y"
+    ],
+    [
+      "B",
+      "R",
+      "L",
+      "M"
+    ],
+    [],
+    []
+  ],
+  "moves": [
+    {
+      "from": 6,
+      "to": 10,
+      "color": "R"
+    },
+    {
+      "from": 0,
+      "to": 11,
+      "color": "Y"
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "color": "C"
+    },
+    {
+      "from": 9,
+      "to": 0,
+      "color": "M"
+    },
+    {
+      "from": 7,
+      "to": 9,
+      "color": "L"
+    },
+    {
+      "from": 8,
+      "to": 11,
+      "color": "Y"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "color": "W"
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "color": "R"
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "color": "P"
+    },
+    {
+      "from": 5,
+      "to": 0,
+      "color": "M"
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "color": "C"
+    },
+    {
+      "from": 6,
+      "to": 11,
+      "color": "Y"
+    },
+    {
+      "from": 8,
+      "to": 6,
+      "color": "W"
+    },
+    {
+      "from": 8,
+      "to": 10,
+      "color": "R"
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "color": "G"
+    },
+    {
+      "from": 1,
+      "to": 6,
+      "color": "W"
+    },
+    {
+      "from": 4,
+      "to": 8,
+      "color": "G"
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "color": "B"
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "color": "O"
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "color": "P"
+    },
+    {
+      "from": 9,
+      "to": 2,
+      "color": "L"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "color": "R"
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "color": "B"
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "color": "P"
+    },
+    {
+      "from": 0,
+      "to": 4,
+      "color": "M"
+    },
+    {
+      "from": 8,
+      "to": 0,
+      "color": "G"
+    },
+    {
+      "from": 3,
+      "to": 1,
+      "color": "O"
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "color": "C"
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "color": "B"
+    },
+    {
+      "from": 3,
+      "to": 11,
+      "color": "Y"
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "color": "C"
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "color": "L"
+    }
+  ]
+}
